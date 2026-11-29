@@ -31,11 +31,12 @@ request.
    e.g. `feat/12_western-kingdoms`, `bug/19_dead-deity-link`. Issue-free
    housekeeping is `chore/<slug>`.
 
-   **Git refuses a commit on `main`.** Hooks in `.githooks/` — `pre-commit`
-   and `pre-merge-commit` — decline it, so the mistake surfaces before the
-   commit exists rather than at push time. `npm install` activates them. To
-   commit on `main` anyway, `git commit --no-verify`; to opt this checkout out
-   entirely, `git config hooks.allowCommitOnMain true`.
+   **Git refuses a commit on `main`, and a commit message that credits an AI
+   assistant.** The POSIX-shell hooks in `.githooks/` decline both at commit
+   time. `npm ci` activates them, and so does running
+   `git config core.hooksPath .githooks`. Bypass the check once with
+   `git commit --no-verify`, or opt this checkout out of the `main` check with
+   `git config hooks.allowCommitOnMain true`.
 
 3. **Make the change**, keeping it small and focused — one feature, one fix, or one
    documentation improvement per pull request.
