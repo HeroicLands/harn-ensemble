@@ -17,7 +17,7 @@ data:
   frame: heavy
   appearance:
     eye_color: hazel
-    hair_color: grey
+    hair_color: gray
     skin_color: fair
     complexion: [clear]
     extra_features: [Overweight, A purple birthmark on his right hand]
@@ -538,7 +538,7 @@ sohl:
 **Frame**: Heavy
 **Weight**: 178 lb
 **Appearance**: Average
-**Hair Colour**: Grey
+**Hair Colour**: Gray
 **Eye Colour**: Hazel
 **Voice**: Average
 **Obvious Medical Traits**: Overweight

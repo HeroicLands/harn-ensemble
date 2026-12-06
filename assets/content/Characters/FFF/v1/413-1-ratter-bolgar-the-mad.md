@@ -17,7 +17,7 @@ data:
   frame: medium
   appearance:
     eye_color: hazel
-    hair_color: grey
+    hair_color: gray
     skin_color: medium
     complexion: [clear]
     extra_features: []
@@ -503,7 +503,7 @@ sohl:
 **Frame**: Medium
 **Weight**: 120 lb
 **Appearance**: Ugly
-**Hair Colour**: Grey
+**Hair Colour**: Gray
 **Eye Colour**: Hazel
 **Voice**: Unpleasant Obvious Medical Blind right eye
 **Traits**:

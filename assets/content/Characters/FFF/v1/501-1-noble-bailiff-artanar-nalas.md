@@ -16,7 +16,7 @@ data:
   weight: 177 lbs
   frame: medium
   appearance:
-    eye_color: grey
+    eye_color: gray
     hair_color: white
     skin_color: fair
     complexion: [clear]
@@ -522,7 +522,7 @@ sohl:
 **Weight**: 177 lb
 **Appearance**: Average
 **Hair Colour**: White
-**Eye Colour**: Grey
+**Eye Colour**: Gray
 **Voice**: Pleasant
 **Obvious Medical Traits**: Persistent cough
 **Apparent Occupation**: Bailiff

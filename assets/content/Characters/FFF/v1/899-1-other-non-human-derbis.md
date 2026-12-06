@@ -13,7 +13,7 @@ data:
   weight: 500 lbs
   frame: massive
   appearance:
-    eye_color: grey
+    eye_color: gray
     hair_color: black
     skin_color: pale
     complexion: [clear]
@@ -132,7 +132,7 @@ hm3:
 **Weight**: 500 lb
 **Appearance**: Frightening
 **Hair Colour**: Black
-**Eye Colour**: Pale grey
+**Eye Colour**: Pale gray
 **Voice**: Unpleasant
 **Obvious Medical Traits**: None
 **Apparent Occupation**: Hunter

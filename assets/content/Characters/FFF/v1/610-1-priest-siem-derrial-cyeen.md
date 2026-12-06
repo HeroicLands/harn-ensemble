@@ -17,7 +17,7 @@ data:
   frame: medium
   appearance:
     eye_color: hazel
-    hair_color: grey
+    hair_color: gray
     skin_color: dark
     complexion: [clear]
     extra_features: [moustache and short goatee]
@@ -620,7 +620,7 @@ sohl:
 **Frame**: Medium
 **Weight**: 170 lb
 **Appearance**: Average
-**Hair Colour**: Grey
+**Hair Colour**: Gray
 **Eye Colour**: Hazel
 **Voice**: Pleasant
 **Obvious Medical Traits**: None

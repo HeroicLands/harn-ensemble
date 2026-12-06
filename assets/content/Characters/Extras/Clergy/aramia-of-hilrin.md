@@ -15,7 +15,7 @@ data:
   weight: 126 lbs
   frame: light
   appearance:
-    eye_color: grey
+    eye_color: gray
     hair_color: "strawberry_blond"
     skin_color: fair
     complexion: [clear]
@@ -657,7 +657,7 @@ sohl:
 **Comeliness**: Ugly
 **Complexion**: Fair
 **Hair Color**: Strawberry Blond
-**Eye Color**: Grey
+**Eye Color**: Gray
 **Voice**: Pleasant
 
 # Dossier {#dossier}

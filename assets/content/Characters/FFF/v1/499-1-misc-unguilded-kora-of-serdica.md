@@ -17,7 +17,7 @@ data:
   frame: medium
   appearance:
     eye_color: blue
-    hair_color: grey
+    hair_color: gray
     skin_color: medium
     complexion: [clear]
     extra_features: [Hand tremor]
@@ -508,7 +508,7 @@ sohl:
 **Frame**: Medium
 **Weight**: 110 lb
 **Appearance**: Attractive
-**Hair Colour**: Grey
+**Hair Colour**: Gray
 **Eye Colour**: Blue
 **Voice**: Pleasant
 **Obvious Medical Traits**: Hand tremor

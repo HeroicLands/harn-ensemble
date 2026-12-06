@@ -15,7 +15,7 @@ data:
   weight: 237 lbs
   frame: heavy
   appearance:
-    eye_color: grey
+    eye_color: gray
     hair_color: blonde
     skin_color: medium
     complexion: [clear]
@@ -503,7 +503,7 @@ sohl:
 **Comeliness**: Attractive
 **Complexion**: Medium
 **Hair Color**: Blond
-**Eye Color**: Grey
+**Eye Color**: Gray
 **Voice**: Excellent
 
 # Dossier {#dossier}

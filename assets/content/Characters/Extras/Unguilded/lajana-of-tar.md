@@ -15,7 +15,7 @@ data:
   weight: 141 lbs
   frame: medium
   appearance:
-    eye_color: grey
+    eye_color: gray
     hair_color: red
     skin_color: medium
     complexion: [clear]
@@ -501,7 +501,7 @@ sohl:
 **Comeliness**: Attractive
 **Complexion**: Medium
 **Hair Color**: Red
-**Eye Color**: Grey
+**Eye Color**: Gray
 **Voice**: Pleasant
 
 # Dossier {#dossier}

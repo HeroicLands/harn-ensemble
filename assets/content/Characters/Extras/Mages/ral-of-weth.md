@@ -15,7 +15,7 @@ data:
   weight: 150 lbs
   frame: heavy
   appearance:
-    eye_color: grey
+    eye_color: gray
     hair_color: auburn
     skin_color: fair
     complexion: [clear]
@@ -632,7 +632,7 @@ sohl:
 **Comeliness**: Average
 **Complexion**: Fair
 **Hair Color**: Auburn
-**Eye Color**: Grey
+**Eye Color**: Gray
 **Voice**: Average
 
 # Dossier {#dossier}

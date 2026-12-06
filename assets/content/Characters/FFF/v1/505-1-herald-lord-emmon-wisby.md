@@ -17,7 +17,7 @@ data:
   frame: heavy
   appearance:
     eye_color: blue
-    hair_color: grey
+    hair_color: gray
     skin_color: medium
     complexion: [clear]
     extra_features: [Limp, Moustache, beard]
@@ -561,7 +561,7 @@ sohl:
 **Frame**: Heavy
 **Weight**: 197 lb
 **Appearance**: Average
-**Hair Colour**: Grey
+**Hair Colour**: Gray
 **Eye Colour**: Blue
 **Voice**: Average
 **Obvious Medical Traits**: Limp

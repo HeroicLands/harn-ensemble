@@ -16,8 +16,8 @@ data:
   weight: 141 lbs
   frame: medium
   appearance:
-    eye_color: grey
-    hair_color: "greying_black"
+    eye_color: gray
+    hair_color: "graying_black"
     skin_color: medium
     complexion: [clear]
     extra_features: []
@@ -562,8 +562,8 @@ sohl:
 **Frame**: Medium
 **Weight**: 141 lb
 **Appearance**: Average
-**Hair Colour**: Black and grey
-**Eye Colour**: Grey
+**Hair Colour**: Black and gray
+**Eye Colour**: Gray
 **Voice**: Average
 **Obvious Medical Traits**: None
 **Apparent Occupation**: Scribe

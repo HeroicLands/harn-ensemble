@@ -15,7 +15,7 @@ data:
   weight: 170 lbs
   frame: medium
   appearance:
-    eye_color: grey
+    eye_color: gray
     hair_color: blonde
     skin_color: fair
     complexion: [scabrous]
@@ -492,7 +492,7 @@ sohl:
 **Comeliness**: Ugly
 **Complexion**: Fair
 **Hair Color**: Blond
-**Eye Color**: Grey
+**Eye Color**: Gray
 **Voice**: Average
 
 # Dossier {#dossier}

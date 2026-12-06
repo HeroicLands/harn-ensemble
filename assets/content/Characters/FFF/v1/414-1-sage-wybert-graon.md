@@ -17,7 +17,7 @@ data:
   frame: heavy
   appearance:
     eye_color: green
-    hair_color: grey
+    hair_color: gray
     skin_color: medium
     complexion: [clear]
     extra_features: []
@@ -555,7 +555,7 @@ sohl:
 **Frame**: Heavy
 **Weight**: 173 lb
 **Appearance**: Average
-**Hair Colour**: Grey
+**Hair Colour**: Gray
 **Eye Colour**: Green
 **Voice**: Excellent
 **Obvious Medical Traits**: None

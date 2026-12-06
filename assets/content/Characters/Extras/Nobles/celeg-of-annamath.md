@@ -15,7 +15,7 @@ data:
   weight: 101 lbs
   frame: scant
   appearance:
-    eye_color: grey
+    eye_color: gray
     hair_color: black
     skin_color: fair
     complexion: [clear]
@@ -510,7 +510,7 @@ sohl:
 **Comeliness**: Average
 **Complexion**: Fair
 **Hair Color**: Black
-**Eye Color**: Grey
+**Eye Color**: Gray
 **Voice**: Average
 
 # Dossier {#dossier}

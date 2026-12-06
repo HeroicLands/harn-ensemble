@@ -17,7 +17,7 @@ data:
   frame: medium
   appearance:
     eye_color: green
-    hair_color: "greying_brown"
+    hair_color: "graying_brown"
     skin_color: medium
     complexion: [clear]
     extra_features: [Moustache, beard]
@@ -532,7 +532,7 @@ sohl:
 **Frame**: Medium
 **Weight**: 157 lb
 **Appearance**: Average
-**Hair Colour**: Brown and grey
+**Hair Colour**: Brown and gray
 **Eye Colour**: Green
 **Voice**: Pleasant
 **Obvious Medical Traits**: None

@@ -17,7 +17,7 @@ data:
   frame: medium
   appearance:
     eye_color: green
-    hair_color: "greying_black"
+    hair_color: "graying_black"
     skin_color: medium
     complexion: [clear]
     extra_features: [Lame right foot]
@@ -501,7 +501,7 @@ sohl:
 **Frame**: Medium
 **Weight**: 157 lb
 **Appearance**: Average
-**Hair Colour**: Black (greying)
+**Hair Colour**: Black (graying)
 **Eye Colour**: Green
 **Voice**: Average
 **Obvious Medical Traits**: Lame right foot

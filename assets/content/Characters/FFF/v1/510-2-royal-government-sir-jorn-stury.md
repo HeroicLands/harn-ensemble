@@ -16,7 +16,7 @@ data:
   weight: 175 lbs
   frame: medium
   appearance:
-    eye_color: grey
+    eye_color: gray
     hair_color: black
     skin_color: dark
     complexion: [clear]
@@ -574,7 +574,7 @@ sohl:
 **Weight**: 175 lb
 **Appearance**: Average
 **Hair Colour**: Black
-**Eye Colour**: Grey
+**Eye Colour**: Gray
 **Voice**: Average
 **Obvious Medical Traits**: None
 **Apparent Occupation**: Knight

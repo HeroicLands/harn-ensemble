@@ -17,7 +17,7 @@ data:
   weight: 171 lbs
   frame: medium
   appearance:
-    eye_color: grey
+    eye_color: gray
     hair_color: brown
     skin_color: dark
     complexion: [clear]
@@ -592,7 +592,7 @@ sohl:
 **Weight**: 171 lb
 **Appearance**: Plain
 **Hair Color**: Greasy Brown
-**Eye Color**: Filmy Grey-Green
+**Eye Color**: Filmy Gray-Green
 **Voice**: Raspy
 **Obvious Medical Traits**: Poor hygiene
 **Apparent Occupation**: Shek-Pvar

@@ -16,7 +16,7 @@ data:
   weight: 157 lbs
   frame: medium
   appearance:
-    eye_color: grey
+    eye_color: gray
     hair_color: brown
     skin_color: fair
     complexion: [clear]
@@ -549,7 +549,7 @@ sohl:
 **Weight**: 157 lb
 **Appearance**: Attractive
 **Hair Colour**: Brown
-**Eye Colour**: Grey
+**Eye Colour**: Gray
 **Voice**: Average
 **Obvious Medical Traits**: Scar (right forearm)
 **Apparent Occupation**: Yeoman Archer

@@ -17,7 +17,7 @@ data:
   frame: medium
   appearance:
     eye_color: green
-    hair_color: grey
+    hair_color: gray
     skin_color: medium
     complexion: [clear]
     extra_features: [Overweight, Moustache, beard]
@@ -510,7 +510,7 @@ sohl:
 **Frame**: Medium
 **Weight**: 224 lb
 **Appearance**: Average
-**Hair Colour**: Grey
+**Hair Colour**: Gray
 **Eye Colour**: Green
 **Voice**: Average
 **Obvious Medical Traits**: Overweight

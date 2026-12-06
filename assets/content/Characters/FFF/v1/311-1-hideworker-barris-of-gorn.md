@@ -16,7 +16,7 @@ data:
   weight: 182 lbs
   frame: heavy
   appearance:
-    eye_color: grey
+    eye_color: gray
     hair_color: black
     skin_color: medium
     complexion: [clear]
@@ -507,7 +507,7 @@ sohl:
 **Weight**: 182 lb
 **Appearance**: Plain
 **Hair Colour**: Black
-**Eye Colour**: Grey
+**Eye Colour**: Gray
 **Voice**: Average
 **Obvious Medical Traits**: Missing teeth
 **Apparent Occupation**: Hideworker

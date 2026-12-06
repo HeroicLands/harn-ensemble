@@ -17,7 +17,7 @@ data:
   frame: heavy
   appearance:
     eye_color: blue
-    hair_color: "greying_brown"
+    hair_color: "graying_brown"
     skin_color: fair
     complexion: [clear]
     extra_features: [moustache and beard]
@@ -582,7 +582,7 @@ sohl:
 **Frame**: Heavy
 **Weight**: 170 lb
 **Appearance**: Average
-**Hair Colour**: Brown (greying)
+**Hair Colour**: Brown (graying)
 **Eye Colour**: Blue
 **Voice**: Pleasant
 **Obvious Medical Traits**: None

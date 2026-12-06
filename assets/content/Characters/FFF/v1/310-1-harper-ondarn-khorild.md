@@ -16,7 +16,7 @@ data:
   weight: 117 lbs
   frame: light
   appearance:
-    eye_color: grey
+    eye_color: gray
     hair_color: blonde
     skin_color: fair
     complexion: [clear]
@@ -506,7 +506,7 @@ sohl:
 **Weight**: 117 lb
 **Appearance**: Attractive
 **Hair Colour**: Blonde
-**Eye Colour**: Grey
+**Eye Colour**: Gray
 **Voice**: Excellent
 **Obvious Medical Traits**: None
 **Apparent Occupation**: Master Harper

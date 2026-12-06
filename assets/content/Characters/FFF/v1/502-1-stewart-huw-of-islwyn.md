@@ -17,7 +17,7 @@ data:
   frame: light
   appearance:
     eye_color: blue
-    hair_color: "greying_blonde"
+    hair_color: "graying_blonde"
     skin_color: fair
     complexion: [clear]
     extra_features: [Moustache]
@@ -520,7 +520,7 @@ sohl:
 **Frame**: Light
 **Weight**: 144 lb
 **Appearance**: Average
-**Hair Colour**: Blond / Grey
+**Hair Colour**: Blond / Gray
 **Eye Colour**: Blue
 **Voice**: Pleasant
 **Obvious Medical Traits**: None

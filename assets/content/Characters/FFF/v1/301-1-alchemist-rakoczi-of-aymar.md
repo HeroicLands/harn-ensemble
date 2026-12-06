@@ -17,7 +17,7 @@ data:
   frame: heavy
   appearance:
     eye_color: hazel
-    hair_color: grey
+    hair_color: gray
     skin_color: fair
     complexion: [clear]
     extra_features: [tremors, moustache and beard, balding]
@@ -516,7 +516,7 @@ sohl:
 **Frame**: Heavy
 **Weight**: 187 lbs
 **Appearance**: Average
-**Hair Colour**: Grey (balding)
+**Hair Colour**: Gray (balding)
 **Eye Colour**: Hazel
 **Voice**: Average
 **Obvious Medical Traits**: Irrational, raving, mood swings, tremors

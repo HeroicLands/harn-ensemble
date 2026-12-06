@@ -16,7 +16,7 @@ data:
   weight: 153 lbs
   frame: medium
   appearance:
-    eye_color: grey
+    eye_color: gray
     hair_color: brown
     skin_color: medium
     complexion: [clear]
@@ -536,7 +536,7 @@ sohl:
 **Weight**: 153 lb
 **Appearance**: Plain
 **Hair Colour**: Brown
-**Eye Colour**: Grey
+**Eye Colour**: Gray
 **Voice**: Unpleasant
 **Obvious Medical Traits**: Hunchback
 **Apparent Occupation**: Herdsman/Beggar

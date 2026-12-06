@@ -17,7 +17,7 @@ data:
   frame: scant
   appearance:
     eye_color: hazel
-    hair_color: "greying_black"
+    hair_color: "graying_black"
     skin_color: medium
     complexion: [clear]
     extra_features: []
@@ -653,7 +653,7 @@ sohl:
 **Frame**: Scant
 **Weight**: 102 lb
 **Appearance**: Ugly
-**Hair Colour**: Black/Grey
+**Hair Colour**: Black/Gray
 **Eye Colour**: Hazel
 **Voice**: Average
 **Obvious Medical Traits**: None

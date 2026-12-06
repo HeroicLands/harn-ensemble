@@ -16,7 +16,7 @@ data:
   weight: 187 lbs
   frame: heavy
   appearance:
-    eye_color: grey
+    eye_color: gray
     hair_color: brown
     skin_color: fair
     complexion: [clear]
@@ -547,7 +547,7 @@ sohl:
 **Weight**: 187 lb
 **Appearance**: Average
 **Hair Colour**: Brown
-**Eye Colour**: Grey
+**Eye Colour**: Gray
 **Voice**: Average
 **Obvious Medical Traits**: None
 **Apparent Occupation**: Villein/scout

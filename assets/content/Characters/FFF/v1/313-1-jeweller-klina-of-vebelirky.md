@@ -17,7 +17,7 @@ data:
   frame: light
   appearance:
     eye_color: hazel
-    hair_color: grey
+    hair_color: gray
     skin_color: medium
     complexion: [clear]
     extra_features: [Beard, moustache]
@@ -534,7 +534,7 @@ sohl:
 **Frame**: Light
 **Weight**: 138 lb
 **Appearance**: Plain
-**Hair Colour**: Grey
+**Hair Colour**: Gray
 **Eye Colour**: Hazel
 **Voice**: Average
 **Obvious Medical Traits**: Constantly sneezing around dogs and cats

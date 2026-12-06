@@ -15,7 +15,7 @@ data:
   weight: 206 lbs
   frame: scant
   appearance:
-    eye_color: grey
+    eye_color: gray
     hair_color: black
     skin_color: fair
     complexion: [clear]
@@ -499,7 +499,7 @@ sohl:
 **Comeliness**: Ugly
 **Complexion**: Fair
 **Hair Color**: Black
-**Eye Color**: Grey
+**Eye Color**: Gray
 **Voice**: Pleasant
 
 # Dossier {#dossier}

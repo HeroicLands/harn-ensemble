@@ -17,7 +17,7 @@ data:
   frame: medium
   appearance:
     eye_color: hazel
-    hair_color: "greying_red"
+    hair_color: "graying_red"
     skin_color: fair
     complexion: [clear]
     extra_features: []
@@ -615,7 +615,7 @@ sohl:
 **Frame**: Medium
 **Weight**: 150 lb
 **Appearance**: Average
-**Hair Colour**: Red and grey
+**Hair Colour**: Red and gray
 **Eye Colour**: Hazel
 **Voice**: Average
 **Obvious Medical Traits**: Left handed

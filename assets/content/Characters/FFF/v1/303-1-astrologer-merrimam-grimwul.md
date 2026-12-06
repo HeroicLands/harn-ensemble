@@ -17,7 +17,7 @@ data:
   frame: medium
   appearance:
     eye_color: hazel
-    hair_color: "greying_black"
+    hair_color: "graying_black"
     skin_color: medium
     complexion: [clear]
     extra_features: [Beard, moustache]
@@ -602,7 +602,7 @@ sohl:
 **Frame**: Medium
 **Weight**: 160 lb
 **Appearance**: Attractive
-**Hair Colour**: Black and grey
+**Hair Colour**: Black and gray
 **Eye Colour**: Hazel
 **Voice**: Pleasant
 **Obvious Medical Traits**: None

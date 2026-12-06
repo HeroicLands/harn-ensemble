@@ -16,7 +16,7 @@ data:
   weight: 75 lbs
   frame: medium
   appearance:
-    eye_color: grey
+    eye_color: gray
     hair_color: "light_brown"
     skin_color: fair
     complexion: [clear]
@@ -144,7 +144,7 @@ hm3:
 **Weight**: 75 lb
 **Appearance**: Plain
 **Hair Color**: Tawny brown
-**Eye Color**: Light grey
+**Eye Color**: Light gray
 **Voice**: Average
 **Obvious Medical Traits**: Scars
 **Apparent Occupation**: Amazon

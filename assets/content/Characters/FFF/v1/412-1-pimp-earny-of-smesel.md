@@ -17,7 +17,7 @@ data:
   frame: heavy
   appearance:
     eye_color: blue
-    hair_color: "greying_brown"
+    hair_color: "graying_brown"
     skin_color: medium
     complexion: [clear]
     extra_features: [Ringworm, missing his front teeth]
@@ -498,7 +498,7 @@ sohl:
 **Frame**: Heavy
 **Weight**: 204 lb
 **Appearance**: Average
-**Hair Colour**: Brown & grey
+**Hair Colour**: Brown & gray
 **Eye Colour**: Blue
 **Voice**: Average
 **Obvious Medical Traits**: Ringworm, missing his front teeth

@@ -17,7 +17,7 @@ data:
   frame: heavy
   appearance:
     eye_color: green
-    hair_color: "greying_black"
+    hair_color: "graying_black"
     skin_color: fair
     complexion: [clear]
     extra_features: []
@@ -547,7 +547,7 @@ sohl:
 **Frame**: Heavy
 **Weight**: 176 lbs
 **Appearance**: Plain
-**Hair Colour**: Black (greying)
+**Hair Colour**: Black (graying)
 **Eye Colour**: Green
 **Voice**: Average
 **Obvious Medical Traits**: Parasites (fleas)

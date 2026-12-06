@@ -15,7 +15,7 @@ data:
   weight: 94 lbs
   frame: scant
   appearance:
-    eye_color: grey
+    eye_color: gray
     hair_color: blonde
     skin_color: pale
     complexion: [clear]
@@ -500,7 +500,7 @@ sohl:
 **Comeliness**: Attractive
 **Complexion**: Pale
 **Hair Color**: Blond
-**Eye Color**: Grey
+**Eye Color**: Gray
 **Voice**: Pleasant
 
 # Dossier {#dossier}

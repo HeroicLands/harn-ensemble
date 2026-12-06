@@ -17,7 +17,7 @@ data:
   frame: light
   appearance:
     eye_color: hazel
-    hair_color: grey
+    hair_color: gray
     skin_color: dark
     complexion: [clear]
     extra_features: []
@@ -509,7 +509,7 @@ sohl:
 **Frame**: Light
 **Weight**: 158 lb
 **Appearance**: Plain
-**Hair Colour**: Grey
+**Hair Colour**: Gray
 **Eye Colour**: Hazel
 **Voice**: Average
 **Obvious Medical Traits**: None

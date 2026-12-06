@@ -16,8 +16,8 @@ data:
   weight: 160 lbs
   frame: medium
   appearance:
-    eye_color: grey
-    hair_color: "greying_brown"
+    eye_color: gray
+    hair_color: "graying_brown"
     skin_color: fair
     complexion: [clear]
     extra_features: []
@@ -1304,8 +1304,8 @@ sohl:
 **Frame**: Medium
 **Weight**: 160 lb
 **Appearance**: Plain
-**Hair Colour**: Brown (greying)
-**Eye Colour**: Grey
+**Hair Colour**: Brown (graying)
+**Eye Colour**: Gray
 **Voice**: Pleasant
 **Obvious Medical Traits**: None
 **Apparent Occupation**: Sage
