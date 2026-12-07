@@ -31,7 +31,7 @@
         "build:unpackdb": "package-build package unpack",
         "build:module": "package-build manifest",
         "build:deps": "package-build deps fetch",
-        "build:site": "run-s build:deps && package-build site build",
+        "build:site": "run-s build:deps && package-build site build --root heroiclands.org",
         "serve:site": "run-s build:deps && package-build site serve",
         "build:pack-release": "package-build release",
         "push:dev": "package-build deploy dev",

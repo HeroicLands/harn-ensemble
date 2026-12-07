@@ -75,6 +75,9 @@ jobs:
             - name: Check WIP workflow gating
               if: ${{ !cancelled() }}
               run: node --test utils/wip-workflows.test.mjs
+            - name: Check the public site build root
+              if: ${{ !cancelled() }}
+              run: node --test utils/site-build.test.mjs
     lint:
         name: Content, prose, and registry checks
         needs: format
